@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="bn"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NINJA TOPUP - Bangladesh Best Top Up</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- TOP PINK BAR -->
+<div class="pinkbar">🥷 NINJA TOPUP - Bangladesh Best Top Up</div>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo"><img src="app-logo.jpg" onerror="this.src='https://i.pravatar.cc/100'"><b>ninjatopup<span>.com</span></b></div>
+  <div class="head-right">
+    <button id="walletBtn" onclick="go('addmoney')">🧾 <span id="walletTop">0</span>৳</button>
+    <img id="headerPhoto" onclick="go('account')" src="https://i.pravatar.cc/100?img=12">
+    <button id="loginTopBtn" onclick="showLogin()">Login</button>
+  </div>
+</header>
+
+<!-- LOGIN PAGE - SUNDOR -->
+<div id="loginPage" class="login-page">
+  <div class="login-card">
+    <h1>Welcome<br><span>Back - NINJA</span> 🤖</h1>
+    <p class="sub">Fast, secure & 30 Sec Delivery</p>
+    <label>Gmail</label><input id="loginEmail" placeholder="Enter Gmail">
+    <label>Name</label><input id="loginName" placeholder="Enter Name">
+    <label>Password</label><input id="loginPass" type="password" placeholder="Enter Password">
+    <label>Refer Code</label><input id="referInput" placeholder="NINJA-XXXX (থাকলে)">
+    <button class="black-btn" onclick="doLogin('auto')">Continue - Robot Login →</button>
+    <div class="row2"><button class="green-btn" onclick="doLogin('login')">Login</button><button class="pink-btn" onclick="doLogin('signup')">Sign Up</button></div>
+    <button class="forgot" onclick="showForgot()">🔑 Forgot Password?</button>
+    <p class="small">Refer দিলে বন্ধু পাবে 10% Commission<br>Support: support@ninjatopup.com</p>
+  </div>
+</div>
+<div id="forgotBox" class="modal hide"><div class="modal-card"><h3>🔑 Forgot Password</h3><input id="forgotEmail" placeholder="Gmail"><input id="forgotNewPass" type="password" placeholder="নতুন Password"><input id="forgotConfirmPass" type="password" placeholder="Confirm Password"><button class="green-btn" onclick="doForgot()">Password Set</button><button onclick="hideForgot()">Cancel</button></div></div>
+
+<!-- HOME -->
+<main id="page-home" class="page active">
+  <div class="notice"><b>● NOTICE</b><marquee>চালু থাকে | ৩০ সেকেন্ডেই ডেলিভারি হয় AI এর মাধ্যমে | যেকোনো সমস্যায় Telegram এ মেসেজ দিন</marquee><button onclick="this.parentElement.style.display='none'">✕</button></div>
+
+  <div class="banner">
+    <span class="pill">নতুন নিয়মে</span>
+    <h2>কোনো খরচ ছাড়া<br><span class="hl">বিকাশ থেকে টাকা পাঠান</span><br>বাংলা QR এ</h2>
+    <div class="vid">▶ কিভাবে পাঠাবেন জানতে<br>ভিডিওটি দেখুন →</div>
+    <div class="banner-icons"><div class="qr">বাংলা QR</div><div class="bk">bKash</div><div class="phone">📱 বাংলা QR</div></div>
+  </div>
+
+  <div class="support2">
+    <a href="https://t.me/+Q6GAbYR_AusxMjE1" target="_blank">✈️ SUPPORT<br><small>Telegram</small></a>
+    <a href="https://t.me/+Q6GAbYR_AusxMjE1" target="_blank">👥 GROUP<br><small>Join Group</small></a>
+  </div>
+
+  <h2 class="sec">| TOPUP</h2>
+  <div id="topupGrid" class="grid"></div>
+
+  <h2 class="sec">| SOCIAL MEDIA SUBSCRIPTIONS</h2>
+  <div class="grid" id="socialGrid"></div>
+
+  <div class="footer-info">
+    <div class="flogo">🥷 <b>ninjatopup.com</b></div>
+    <p>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন। তাহলে দ্রুত সমাধান পেয়ে যাবেন।</p>
+    <p class="grey">নোটিশ:<br>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন। তাহলে দ্রুত সমাধান পেয়ে যাবেন।</p>
+    <div class="row2"><button onclick="window.open('https://youtube.com','_blank')">▶ YouTube</button><button onclick="window.open('https://t.me/+Q6GAbYR_AusxMjE1','_blank')">✈ Telegram</button></div>
+    <h2>Contact Us</h2>
+    <div class="help-card">✈️ <div><b>Telegram HelpLine ✅</b><br>সকাল ৮টা থেকে রাত ১২টা</div></div>
+    <div class="links">About Us &nbsp; Terms & Conditions &nbsp; Privacy Policy<br>Refund & Return Policy &nbsp; Delete Account Policy</div>
+    <p class="center">All Rights Reserved | Developed By <b>Team NINJA</b></p>
+  </div>
+</main>
+
+<!-- PRODUCT -->
+<main id="page-product" class="page">
+  <button onclick="go('home')" class="back">← Back</button>
+  <div class="prod-head"><div class="pimg" id="prodImg">💎</div><div><h2 id="productTitle">FF Like</h2><span class="ok">✓ 30 সেকেন্ডে ডেলিভারি - Robot</span></div></div>
+  <div class="card"><div class="step"><span>1</span><b>Select Recharge</b></div><div id="rechargeOptions" class="grid2"></div></div>
+  <div class="card"><div class="step"><span>2</span><b>Account Info</b></div><input id="detailUID" placeholder="এখানে গেমের আইডি কোড দিন"><button class="green-btn" onclick="checkUID()">🤖 Check UID - Robot</button><div id="uidResult" class="hide okbox">🤖 UID Found - <span id="showUID"></span></div></div>
+  <div class="card"><div class="step"><span>3</span><b>Select one option</b></div><div class="row2"><div class="pay sel" onclick="selectPay(this,'wallet')">🥷 NINJA<br>Wallet Pay</div><div class="pay" onclick="selectPay(this,'instant')">bKash / নগদ<br>Instant Pay - 01837450067</div></div><p>ⓘ ব্যালেন্স <b id="detailBalance">0</b>৳ &nbsp; ⓘ প্রয়োজন <b id="detailNeed">0</b>৳</p><button class="green-btn big" onclick="confirmOrder()">🤖 Buy Now - Robot Delivery</button></div>
+</main>
+
+<!-- ORDERS -->
+<main id="page-orders" class="page"><h2>My Orders</h2><div id="ordersList"></div><button class="black-btn" onclick="go('home')">ORDER NOW</button></main>
+
+<!-- ADD MONEY -->
+<main id="page-addmoney" class="page">
+  <div class="add-hero"><span class="pill2">⚡ INSTANT & SECURE</span><h1>Add Money to<br><span>ninjatopup</span></h1><p>Fast, protected wallet recharge for uninterrupted top-ups.</p><div class="taka">৳ <span>+</span></div></div>
+  <div class="card"><div class="step"><span>🧾</span><div><b>Enter Amount</b><br><small>Type the amount you want to add.</small></div></div><label>AMOUNT</label><div class="amt-input">৳ <input id="addAmt" type="number" placeholder="Enter amount"></div><p class="green">✓ Amount will be added to your ninjatopup wallet</p><button class="grey-btn" onclick="goToPay()">🧾 Add Money Securely →</button><div class="row3"><div>⚡<b>Instant</b><small>Quick balance update</small></div><div>🔒<b>Secure</b><small>Protected payment</small></div><div>🎧<b>Support</b><small>Help when needed</small></div></div><div class="safe">🛡 <div><b>100% Safe & Secure</b><br><small>Your payment is encrypted and handled through trusted payment partners.</small></div></div></div>
+  <div class="card"><div class="step"><span>▶</span><div><b>How to add money</b><br><small>Watch the short guide before completing your payment.</small></div></div><div class="video-box">Bangla QR এর মাধ্যমে কিভাবে<br>ninjatopup<br><span>এখানে দেখুন ▶ YouTube</span></div></div>
+  <div class="footer-info"><div class="flogo">🥷 <b>ninjatopup.com</b></div><p>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন।</p></div>
+</main>
+
+<!-- PAYMENT -->
+<main id="page-payment" class="page">
+  <div class="pay-head"><button onclick="go('addmoney')">🏠</button><button onclick="go('home')">✕</button></div>
+  <h2 class="center">Payment</h2>
+  <button class="blue-btn">মোবাইল ব্যাংকিং</button>
+  <div class="grid2 paygrid">
+    <div class="paycard" onclick="selectGateway('Rocket',this)">🚀 <b>রকেট</b><small>01837450067</small></div>
+    <div class="paycard" onclick="selectGateway('Upay',this)">🟡 <b>উপায়</b><small>01837450067</small></div>
+    <div class="paycard sel" onclick="selectGateway('bKash',this)">🩷 <b>bKash</b><small>01837450067</small></div>
+    <div class="paycard" onclick="selectGateway('Nagad',this)">🟠 <b>নগদ</b><small>01636487523</small></div>
+  </div>
+  <div class="card"><p><b>ট্রানজেকশন আইডি দিন</b></p><input id="trxId" placeholder="TrxID দিন - Ex: 9HX7K2L..."><p>নাম্বার: <b id="finalNumber">01837450067</b> <button onclick="copyNum()">⎙ কপি</button></p><p>পরিমাণ: <b id="finalAmt">0</b>৳</p><p class="red">⚠️ ভুল TrxID দিলে টাকা Add হবে না। একই TrxID ২ বার চলবে না।</p></div>
+  <button class="lightblue-btn" onclick="doVerify()">পে করুন <span id="payAmtText">0.00</span></button>
+</main>
+
+<!-- CODES -->
+<main id="page-codes" class="page"><h2>My Codes</h2><div class="card center"><p>No code data found !</p><input id="redeemInput" placeholder="Redeem Code - NINJA10"><button class="green-btn" onclick="redeem()">Redeem Code</button><p id="redeemMsg"></p></div></main>
+
+<!-- ACCOUNT -->
+<main id="page-account" class="page">
+  <h3 class="small-title">ACCOUNT</h3><h2>User Information</h2>
+  <div class="card info">
+    <div class="info-row">👤 <div><small>NAME</small><b id="accName">-</b></div></div>
+    <div class="info-row">📞 <div><small>PHONE</small><b id="accPhone">-</b></div></div>
+    <div class="info-row">✉️ <div><small>EMAIL</small><b id="accEmail">-</b></div></div>
+    <div class="info-row">🪪 <div><small>USER ID</small><b id="accId">-</b></div></div>
+  </div>
+  <div class="card"><p>Wallet Balance</p><h1>Tk <span id="wallet">0</span></h1><p>Rank: <b id="rankName">Bronze</b> | Orders: <b id="statOrders">0</b> | Total Spend: <b id="statTotal">0 Tk</b></p><button class="black-btn" onclick="logout()">Logout</button></div>
+  <div class="footer-info"><div class="flogo">🥷 <b>ninjatopup.com</b></div><p>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন।</p></div>
+</main>
+
+<!-- REFER -->
+<main id="page-refer" class="page"><h2>🔗 Refer & Earn - 10%</h2><div class="card"><p>তোমার Code</p><h1 id="myReferCode">-</h1><button class="green-btn" onclick="copyRefer()">📋 Copy Code</button><input id="myReferLink" readonly><button class="black-btn" onclick="copyLink()">Copy Link</button></div><div class="card">Refer: <b id="referCount">0</b> | Earn: <b id="referEarn">0 Tk</b><div id="referHistory"></div></div></main>
+
+<a class="float" href="https://wa.me/8801636487523" target="_blank">🎧</a>
+
+<nav class="bottom">
+  <button onclick="go('home')" data-p="home">🏠<br>Home</button>
+  <button onclick="go('orders')" data-p="orders">🧳<br>My Orders</button>
+  <button onclick="go('addmoney')" data-p="addmoney" class="center-btn">+</button>
+  <button onclick="go('codes')" data-p="codes">🧾<br>My Codes</button>
+  <button onclick="go('account')" data-p="account">👤<br>My Account</button>
+</nav>
+
+<script src="games.js"></script>
+<script src="app.js"></script>
+</body></html>
