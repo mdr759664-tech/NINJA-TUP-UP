@@ -1,0 +1,87 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Hind Siliguri',sans-serif}
+body{background:#eef1f6;padding-bottom:95px}
+.hide{display:none!important}
+.pinkbar{background:#ff0066;color:#fff;text-align:center;padding:10px;font-weight:800;font-size:13px}
+.header{background:#fff;display:flex;justify-content:space-between;align-items:center;padding:10px 12px;position:sticky;top:0;z-index:20;box-shadow:0 2px 8px #0001}
+.logo{display:flex;align-items:center;gap:6px;font-size:20px;font-weight:900}
+.logo img{width:36px;height:36px;border-radius:8px;object-fit:cover}
+.logo span{color:#ff0066}
+.head-right{display:flex;gap:8px;align-items:center}
+.head-right button{border:0;background:#000;color:#fff;padding:8px 14px;border-radius:20px;font-weight:800}
+.head-right img{width:36px;height:36px;border-radius:50%;border:2px solid #00c853;object-fit:cover}
+.notice{background:#000;color:#fff;display:flex;align-items:center;margin:10px;border-radius:12px;overflow:hidden}
+.notice b{background:#ff0066;padding:10px;white-space:nowrap}
+.notice marquee{padding:8px}
+.notice button{background:none;border:0;color:#fff;padding:0 10px}
+.banner{margin:10px;border-radius:16px;padding:18px;color:#fff;background:linear-gradient(120deg,#0aa,#0a7 60%,#1cc);position:relative;overflow:hidden}
+.pill{background:#fff;color:#0a7;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:800}
+.banner h2{font-size:28px;line-height:1.25;margin-top:10px}
+.banner .hl{background:#ff2a5a;padding:0 8px;border-radius:6px}
+.vid{background:#fff;color:#000;display:inline-flex;padding:8px 12px;border-radius:20px;margin-top:12px;font-weight:800;font-size:13px}
+.banner-icons{position:absolute;right:10px;top:40px;display:flex;gap:6px}
+.qr,.bk{background:#fff;color:#000;padding:8px;border-radius:10px;font-weight:800;font-size:12px}
+.phone{background:#fff;color:#000;padding:8px;border-radius:12px;font-size:12px;font-weight:800}
+.support2{display:flex;gap:10px;margin:10px}
+.support2 a{flex:1;background:#000;color:#fff;padding:12px;border-radius:12px;text-decoration:none;font-weight:800}
+.sec{margin:16px 12px;font-size:22px;border-left:5px solid #000;padding-left:8px}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;padding:0 10px}
+.card2{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 8px #0001;cursor:pointer;text-align:center}
+.card2 .top{height:125px;background:linear-gradient(180deg,#7b2fff,#3b0a8a);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:900;padding:6px}
+.card2 .top small{background:#ffe600;color:#000;padding:2px 8px;border-radius:10px;font-size:11px;margin-bottom:6px}
+.card2 p{padding:10px 4px;font-size:12px;font-weight:700}
+.page{display:none;padding:0 0 10px}.page.active{display:block}
+.footer-info{background:#eef1f6;padding:16px}
+.flogo{font-size:20px;font-weight:900;margin-bottom:8px}
+.help-card{background:#fff;padding:14px;border-radius:12px;display:flex;gap:10px;margin:12px 0}
+.links{text-align:center;color:#666;font-size:13px;line-height:1.8;margin:14px 0}
+.center{text-align:center}.grey{color:#666;margin:10px 0}
+.row2{display:flex;gap:10px;margin:10px 0}.row2 button,.row2 .pay{flex:1;padding:12px;border-radius:12px;border:2px solid #ddd;background:#fff;font-weight:800}
+.row2 .pay.sel{border-color:#00c853;background:#eafff1}
+.login-page{position:fixed;inset:0;background:#fff;z-index:100;overflow:auto;padding:20px;display:none}
+.login-page.show{display:block}
+.login-card h1{font-size:32px;line-height:1.1}.login-card h1 span{color:#ff0066}
+.sub{color:#666;margin:8px 0 16px}
+input{width:100%;padding:13px;border:2px solid #ddd;border-radius:12px;margin:8px 0;font-size:15px}
+label{font-size:12px;font-weight:800;color:#666}
+.black-btn,.green-btn,.pink-btn,.grey-btn,.blue-btn,.lightblue-btn{width:100%;padding:14px;border:0;border-radius:14px;font-weight:900;margin:8px 0;cursor:pointer}
+.black-btn{background:#000;color:#fff}.green-btn{background:#00c853;color:#fff}.pink-btn{background:#ff0066;color:#fff}.grey-btn{background:#5a6b7a;color:#fff}.blue-btn{background:#1a3a8f;color:#fff}.lightblue-btn{background:#dbeafe;color:#1a3a8f}
+.forgot{width:100%;padding:12px;background:#fff7e0;border:2px solid #ff0066;color:#ff0066;border-radius:12px;font-weight:800}
+.small{font-size:12px;color:#666;text-align:center;margin-top:10px}
+.modal{position:fixed;inset:0;background:#0008;z-index:120;display:flex;align-items:center;justify-content:center;padding:16px}
+.modal-card{background:#fff;padding:20px;border-radius:20px;width:100%;max-width:340px}
+.back{background:#fff;border:1px solid #ddd;padding:8px 14px;border-radius:20px;margin:10px}
+.prod-head{background:#fff;display:flex;gap:12px;padding:14px;border-radius:14px;margin:10px;align-items:center}
+.pimg{width:80px;height:80px;background:#00c853;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:36px}
+.ok{background:#eafff1;color:#0a7;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:800}
+.card{background:#fff;margin:10px;border-radius:16px;padding:14px}
+.step{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.step span{width:32px;height:32px;background:#00c853;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid2 label{border:2px solid #ddd;padding:12px;border-radius:12px;text-align:center;display:block;cursor:pointer}
+.grid2 label.sel{border-color:#00c853;background:#eafff1}
+.okbox{background:#eafff1;border:2px solid #00c853;padding:10px;border-radius:12px;margin-top:10px;font-weight:800}
+.big{font-size:17px}
+.add-hero{background:linear-gradient(135deg,#0b2e23,#0a5a3a);color:#fff;margin:10px;border-radius:20px;padding:20px;position:relative}
+.pill2{background:#000;padding:6px 12px;border-radius:20px;font-size:12px}
+.add-hero h1{font-size:30px;margin-top:12px}.add-hero h1 span{color:#3a7a5a}
+.add-hero p{opacity:.8;margin-top:8px;font-size:14px}
+.taka{position:absolute;right:16px;bottom:16px;width:70px;height:70px;background:#0f3d2e;border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:34px}
+.taka span{position:absolute;right:-6px;top:-6px;background:#00ff88;color:#000;width:22px;height:22px;border-radius:50%;font-size:16px;display:flex;align-items:center;justify-content:center}
+.amt-input{display:flex;align-items:center;gap:8px;border:2px solid #ddd;border-radius:14px;padding:4px 12px}
+.amt-input input{border:0;outline:none}
+.green{color:#0a7;font-weight:700;font-size:13px;margin:8px 0}
+.row3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:14px 0;text-align:center}
+.row3 div{border:1px solid #ddd;border-radius:12px;padding:10px;font-size:13px}
+.safe{display:flex;gap:10px;background:#eafff6;padding:12px;border-radius:12px}
+.video-box{background:linear-gradient(90deg,#3a0a2e,#6a0a4a);color:#fff;padding:20px;border-radius:14px;font-weight:900;font-size:18px;margin-top:10px}
+.pay-head{display:flex;justify-content:space-between;padding:10px}
+.pay-head button{border:0;background:#fff;width:40px;height:40px;border-radius:12px}
+.paygrid{padding:10px}.paycard{background:#fff;padding:16px;border-radius:14px;text-align:center;border:2px solid #ddd;cursor:pointer}.paycard.sel{border-color:#ff0066}.paycard small{display:block;color:#666}
+.red{color:red;font-weight:700;font-size:13px;margin-top:8px}
+.info .info-row{display:flex;gap:12px;align-items:center;padding:14px;border-bottom:1px solid #eee}
+.info .info-row small{display:block;color:#888;font-size:11px}
+.small-title{font-size:13px;letter-spacing:3px;margin:14px 10px}.float{position:fixed;right:14px;bottom:100px;width:56px;height:56px;background:#000;color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;border:3px solid #fff;z-index:30;text-decoration:none}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:6px 0 10px;box-shadow:0 -2px 12px #0002;z-index:40}
+.bottom button{border:0;background:none;color:#555;font-weight:700;font-size:12px}
+.bottom button.on{color:#000}
+.center-btn{width:56px;height:56px;background:#000;color:#fff;border-radius:50%!important;font-size:30px!important;margin-top:-26px;border:4px solid #fff!important;box-shadow:0 4px 12px #0003}
