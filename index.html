@@ -1,140 +1,108 @@
-<!DOCTYPE html>
-<html lang="bn"><head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NINJA TOPUP - Bangladesh Best Top Up</title>
-<link rel="stylesheet" href="style.css">
-<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;700;800&display=swap" rel="stylesheet">
-</head>
-<body>
-
-<!-- TOP PINK BAR -->
+<!DOCTYPE html><html lang="bn"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><title>NINJA TOPUP - Bangladesh Best Top Up</title><link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@500;700;800&display=swap" rel="stylesheet"><script src="games.js"></script><style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Hind Siliguri',Arial,sans-serif;-webkit-tap-highlight-color:transparent}html{touch-action:manipulation}body{background:#fff;padding-bottom:120px;overflow-x:hidden}
+.pinkbar{background:#e91e63;color:#fff;text-align:center;padding:8px;font-size:13px;font-weight:800}
+.header{position:sticky;top:0;z-index:50;background:#fff;display:flex;align-items:center;justify-content:space-between;padding:10px 12px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px}.logo img{width:36px;height:36px;border-radius:8px;object-fit:cover}.logo span{color:#e91e63;font-size:12px}
+.head-right{display:flex;align-items:center;gap:8px}.head-right button{border:none;padding:8px 12px;border-radius:20px;font-weight:800;cursor:pointer}.head-right .bdt{background:#f5f5f5}.head-right .login{background:#e91e63;color:#fff}
+#headerPhoto{width:34px;height:34px;border-radius:50%;object-fit:cover;cursor:pointer;border:2px solid #e91e63}
+.banner{margin:12px;border-radius:16px;overflow:hidden;background:linear-gradient(135deg,#111,#e91e63);color:#fff;padding:18px;position:relative}.banner h2{font-size:26px;line-height:1.1}.banner .pill{background:#fff;color:#e91e63;padding:4px 10px;border-radius:20px;font-size:12px;font-weight:800}.banner button{background:#fff;border:none;padding:10px 16px;border-radius:20px;font-weight:900;margin-top:12px}
+.notice{background:#111;color:#ffeb3b;display:flex;align-items:center;margin:10px;border-radius:8px;overflow:hidden}.notice b{background:#ffeb3b;color:#111;padding:8px;font-size:12px;white-space:nowrap}.notice marquee{font-size:12px;font-weight:800}.notice button{background:none;border:none;color:#fff;padding:8px}
+.sec{padding:14px 12px 6px;font-size:18px;font-weight:900;display:flex;justify-content:space-between;align-items:center}.sec span{font-size:12px;color:#e91e63;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;padding:0 12px}.card{background:#fff;border:1px solid #eee;border-radius:16px;overflow:hidden;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.05);position:relative}.card .img{height:110px;background:linear-gradient(135deg,#e91e63,#ff9800);display:flex;align-items:center;justify-content:center;font-size:44px;overflow:hidden}.card .img img{width:100%;height:100%;object-fit:cover}.card .name{padding:10px;font-size:13px;font-weight:800;text-align:center}.badge{position:absolute;top:8px;left:8px;background:#e91e63;color:#fff;font-size:10px;font-weight:900;padding:4px 8px;border-radius:20px}.badge.green{background:#00c853}.badge.blue{background:#007aff}.tag{position:absolute;top:8px;right:8px;background:#fff;font-size:10px;font-weight:800;padding:4px 8px;border-radius:20px}
+.flash{background:#fff3f3;margin:12px;border-radius:16px;padding:14px;border:1px solid #ffd1dc}.flash b{color:#e91e63}
+.serviceGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 12px}.serviceCard{background:#f8f8f8;border-radius:16px;padding:14px;text-align:center;cursor:pointer}.serviceCard b{font-size:14px}
+.playGrid{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:8px;padding:0 12px}.playCard{background:#fff;border:1px solid #eee;border-radius:14px;padding:12px 6px;text-align:center;font-size:12px;font-weight:800}
+.joinBox{margin:12px;background:#111;color:#fff;border-radius:16px;padding:16px}.joinGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}.joinGrid a{background:#fff;color:#111;border-radius:12px;padding:12px;text-align:center;font-weight:800;text-decoration:none;font-size:13px}
+.newsBox{margin:12px;border:1px solid #eee;border-radius:16px;padding:14px}.newsItem{display:flex;gap:10px;padding:10px 0;border-bottom:1px solid #eee}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;align-items:flex-end;padding:8px 0 10px;box-shadow:0 -2px 12px rgba(0,0,0,.15);z-index:450}.bottom button{border:none;background:none;font-size:11px}.bottom button.center{background:#e91e63!important;color:#fff!important;width:56px!important;height:56px!important;border-radius:50%!important;font-size:28px!important;margin-top:-28px!important;border:4px solid #fff!important;box-shadow:0 4px 16px rgba(233,30,99,.5)!important}
+.float{position:fixed;right:14px;bottom:100px;z-index:80;width:56px;height:56px;border-radius:50%;background:#fff;border:2px solid #e91e63;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 6px 18px rgba(0,0,0,.2);cursor:pointer}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:400;align-items:flex-end;justify-content:center}.modal.open{display:flex}.modalBox{background:#fff;width:100%;max-height:92dvh;overflow-y:auto;border-radius:18px 18px 0 0;padding-bottom:120px}.modalHead{padding:12px;display:flex;justify-content:space-between;border-bottom:1px solid #eee;position:sticky;top:0;background:#fff;z-index:5}
+input{width:100%;padding:12px;border:1px solid #ddd;border-radius:12px;margin-top:9px}button{cursor:pointer}.btnMain{width:100%;background:#e91e63;color:#fff;border:none;padding:12px;border-radius:12px;font-weight:900;margin-top:10px}.btnGreen{width:100%;background:#00c853;color:#fff;border:none;padding:12px;border-radius:12px;font-weight:900;margin-top:10px}.btnBlack{width:100%;background:#111;color:#fff;border:none;padding:12px;border-radius:12px;font-weight:900;margin-top:10px}
+.pkgGrid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pkg{border:1px solid #eee;border-radius:12px;padding:10px;font-size:12px;cursor:pointer}.pkg b{display:block}.pkg span{color:#e91e63;font-weight:900}.pkg.sel{border:2px solid #e91e63!important;background:#fff0f5!important}
+.pkgTabs{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px}.pkgTabs button{border:1.5px solid #ddd;background:#fff;padding:8px 12px;border-radius:20px;white-space:nowrap;font-weight:800;font-size:12px}.pkgTabs button.on{background:#e91e63;color:#fff;border-color:#e91e63}
+.payGrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.pay{border:2px solid #eee;border-radius:14px;padding:12px;text-align:center;cursor:pointer;font-weight:800}.pay.sel{border-color:#e91e63;background:#fff0f5}
+.toast{position:fixed;bottom:130px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:10px 16px;border-radius:20px;z-index:99999;display:none;max-width:90%;text-align:center}
+.hidden{display:none!important}
+#loginPage{position:fixed;inset:0;z-index:1000;background:#fff0f5;overflow-y:auto;padding-bottom:90px;display:none}#loginPage.show{display:block}.login-card{background:#fff;margin:20px;border-radius:20px;padding:20px;box-shadow:0 12px 35px rgba(0,0,0,.08)}.login-card h1{font-size:32px;line-height:1}.login-card h1 span{color:#e91e63}.login-card .sub{color:#666;font-size:13px;margin:8px 0 16px}label{font-size:12px;font-weight:800;display:block;margin-top:12px}.row2{display:flex;gap:8px}.row2 button{flex:1}
+.footer-info{padding:16px;color:#333}.footer-info .flogo{font-size:20px;font-weight:900}.footer-info p{font-size:13px;color:#666;margin-top:8px;line-height:1.6}
+</style></head><body>
 <div class="pinkbar">🥷 NINJA TOPUP - Bangladesh Best Top Up</div>
+<header class="header"><div class="logo"><img src="app-logo.jpg" onerror="this.src='https://i.pravatar.cc/100'">ninjatopup<span>.com</span></div><div class="head-right"><button class="bdt" onclick="showToast('Currency: BDT')">BDT ▾</button><button onclick="goAddMoney()">🧾 <span id="walletTop">0</span>৳</button><img id="headerPhoto" onclick="openAccount()" src="https://i.pravatar.cc/100?img=12"><button class="login" id="loginTopBtn" onclick="showLogin()">Sign in</button></div></header>
 
-<!-- HEADER -->
-<header class="header">
-  <div class="logo"><img src="app-logo.jpg" onerror="this.src='https://i.pravatar.cc/100'"><b>ninjatopup<span>.com</span></b></div>
-  <div class="head-right">
-    <button id="walletBtn" onclick="go('addmoney')">🧾 <span id="walletTop">0</span>৳</button>
-    <img id="headerPhoto" onclick="go('account')" src="https://i.pravatar.cc/100?img=12">
-    <button id="loginTopBtn" onclick="showLogin()">Login</button>
-  </div>
-</header>
+<div id="loginPage"><div class="login-card"><h1>Welcome<br><span>Back - NINJA</span> 🤖</h1><p class="sub">Fast, secure & 30 Sec Delivery</p><label>Gmail</label><input id="loginEmail" placeholder="Enter Gmail"><label>Name</label><input id="loginName" placeholder="Enter Name"><label>Password</label><input id="loginPass" type="password" placeholder="Enter Password"><label>Refer Code</label><input id="referInput" placeholder="NINJA-XXXX (থাকলে)"><button class="btnBlack" onclick="doLogin('auto')">Continue - Robot Login →</button><div class="row2"><button class="btnGreen" onclick="doLogin('login')">Login</button><button class="btnMain" onclick="doLogin('signup')">Sign Up</button></div><button onclick="showForgot()" style="background:none;border:none;color:#e91e63;font-weight:800;width:100%;margin-top:10px">🔑 Forgot Password?</button><p style="text-align:center;color:#888;font-size:12px;margin-top:10px">Refer দিলে বন্ধু পাবে 10% Commission<br>Support: support@ninjatopup.com</p><button class="btnGreen" onclick="hideLogin()">← Back to Home</button></div></div>
+<div id="forgotBox" class="modal"><div class="modalBox"><div class="modalHead"><b>🔑 Forgot Password</b><span onclick="hideForgot()" style="cursor:pointer">✕</span></div><div style="padding:14px"><input id="forgotEmail" placeholder="Gmail"><input id="forgotNewPass" type="password" placeholder="নতুন Password"><input id="forgotConfirmPass" type="password" placeholder="Confirm Password"><button class="btnGreen" onclick="doForgot()">Password Set</button></div></div></div>
 
-<!-- LOGIN PAGE - SUNDOR -->
-<div id="loginPage" class="login-page">
-  <div class="login-card">
-    <h1>Welcome<br><span>Back - NINJA</span> 🤖</h1>
-    <p class="sub">Fast, secure & 30 Sec Delivery</p>
-    <label>Gmail</label><input id="loginEmail" placeholder="Enter Gmail">
-    <label>Name</label><input id="loginName" placeholder="Enter Name">
-    <label>Password</label><input id="loginPass" type="password" placeholder="Enter Password">
-    <label>Refer Code</label><input id="referInput" placeholder="NINJA-XXXX (থাকলে)">
-    <button class="black-btn" onclick="doLogin('auto')">Continue - Robot Login →</button>
-    <div class="row2"><button class="green-btn" onclick="doLogin('login')">Login</button><button class="pink-btn" onclick="doLogin('signup')">Sign Up</button></div>
-    <button class="forgot" onclick="showForgot()">🔑 Forgot Password?</button>
-    <p class="small">Refer দিলে বন্ধু পাবে 10% Commission<br>Support: support@ninjatopup.com</p>
-  </div>
-</div>
-<div id="forgotBox" class="modal hide"><div class="modal-card"><h3>🔑 Forgot Password</h3><input id="forgotEmail" placeholder="Gmail"><input id="forgotNewPass" type="password" placeholder="নতুন Password"><input id="forgotConfirmPass" type="password" placeholder="Confirm Password"><button class="green-btn" onclick="doForgot()">Password Set</button><button onclick="hideForgot()">Cancel</button></div></div>
-
-<!-- HOME -->
-<main id="page-home" class="page active">
-  <div class="notice"><b>● NOTICE</b><marquee>চালু থাকে | ৩০ সেকেন্ডেই ডেলিভারি হয় AI এর মাধ্যমে | যেকোনো সমস্যায় Telegram এ মেসেজ দিন</marquee><button onclick="this.parentElement.style.display='none'">✕</button></div>
-
-  <div class="banner">
-    <span class="pill">নতুন নিয়মে</span>
-    <h2>কোনো খরচ ছাড়া<br><span class="hl">বিকাশ থেকে টাকা পাঠান</span><br>বাংলা QR এ</h2>
-    <div class="vid">▶ কিভাবে পাঠাবেন জানতে<br>ভিডিওটি দেখুন →</div>
-    <div class="banner-icons"><div class="qr">বাংলা QR</div><div class="bk">bKash</div><div class="phone">📱 বাংলা QR</div></div>
-  </div>
-
-  <div class="support2">
-    <a href="https://t.me/+Q6GAbYR_AusxMjE1" target="_blank">✈️ SUPPORT<br><small>Telegram</small></a>
-    <a href="https://t.me/+Q6GAbYR_AusxMjE1" target="_blank">👥 GROUP<br><small>Join Group</small></a>
-  </div>
-
-  <h2 class="sec">| TOPUP</h2>
-  <div id="topupGrid" class="grid"></div>
-
-  <h2 class="sec">| SOCIAL MEDIA SUBSCRIPTIONS</h2>
-  <div class="grid" id="socialGrid"></div>
-
-  <div class="footer-info">
-    <div class="flogo">🥷 <b>ninjatopup.com</b></div>
-    <p>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন। তাহলে দ্রুত সমাধান পেয়ে যাবেন।</p>
-    <p class="grey">নোটিশ:<br>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন। তাহলে দ্রুত সমাধান পেয়ে যাবেন।</p>
-    <div class="row2"><button onclick="window.open('https://youtube.com','_blank')">▶ YouTube</button><button onclick="window.open('https://t.me/+Q6GAbYR_AusxMjE1','_blank')">✈ Telegram</button></div>
-    <h2>Contact Us</h2>
-    <div class="help-card">✈️ <div><b>Telegram HelpLine ✅</b><br>সকাল ৮টা থেকে রাত ১২টা</div></div>
-    <div class="links">About Us &nbsp; Terms & Conditions &nbsp; Privacy Policy<br>Refund & Return Policy &nbsp; Delete Account Policy</div>
-    <p class="center">All Rights Reserved | Developed By <b>Team NINJA</b></p>
-  </div>
+<main id="homePage">
+<div class="notice"><b>● NOTICE</b><marquee>চালু থাকে | ৩০ সেকেন্ডেই ডেলিভারি হয় AI এর মাধ্যমে | যেকোনো সমস্যায় Telegram এ মেসেজ দিন</marquee><button onclick="this.parentElement.style.display='none'">✕</button></div>
+<div class="banner"><span class="pill">নতুন নিয়মে</span><h2 style="margin-top:10px">কোনো খরচ ছাড়া<br>বিকাশ থেকে টাকা পাঠান<br>বাংলা QR এ</h2><button onclick="goAddMoney()">Add Money →</button><div style="margin-top:10px;font-size:12px">▶ কিভাবে পাঠাবেন জানতে ভিডিওটি দেখুন →</div></div>
+<div class="sec">🔥 Popular Now <span onclick="renderGames()">See all →</span></div>
+<div class="grid" id="gameGrid"></div>
+<div class="flash"><b>⚡ Flash Sale</b><p style="font-size:13px;margin-top:4px">Free Fire Weekly Only 155 Tk | 25 Diamond 21 Tk | Monthly 780 Tk</p><button class="btnMain" style="width:auto;padding:8px 16px" onclick="openGame(1)">Buy Now →</button></div>
+<div class="sec">🎮 All Topup <span>6 Games</span></div>
+<div class="grid" id="allGrid"></div>
+<div class="sec">🛎️ Service</div>
+<div class="serviceGrid"><div class="serviceCard" onclick="showToast('Netflix Coming Soon')">🎬<br><b>NETFLIX & PRIME VIDEO</b><br><small>1 Month 350 Tk</small></div><div class="serviceCard" onclick="openGame(4)">⭐<br><b>TELEGRAM STARS</b><br><small>50 Stars 109 Tk</small></div><div class="serviceCard" onclick="showToast('VPN Coming Soon')">🛡️<br><b>PREMIUM VPN</b><br><small>1 Month 220 Tk</small></div><div class="serviceCard" onclick="showToast('CapCut Coming Soon')">✂️<br><b>CapCut Premium</b><br><small>7 Days 176 Tk</small></div></div>
+<div class="sec">🎲 Play & Win</div>
+<div class="playGrid"><div class="playCard" onclick="playWin('Mind Game')">🧠<br>Mind Game</div><div class="playCard" onclick="playWin('Spin to Win')">🎡<br>Spin to Win</div><div class="playCard" onclick="playWin('Lucky Dice')">🎲<br>Lucky Dice</div><div class="playCard" onclick="playWin('Scratch')">🎫<br>Scratch to Win</div></div>
+<div class="sec">🛍️ Recent Orders</div><div id="recentList" style="padding:0 12px"></div>
+<div class="joinBox"><b>👥 Join our community</b><p style="font-size:13px;color:#ccc;margin-top:4px">Offer + Giveaway + Fast Support</p><div class="joinGrid"><a href="https://wa.me/8801636487523" target="_blank">💚 WhatsApp</a><a href="https://t.me/+Q6GAbYR_AusxMjE1" target="_blank">✈️ Telegram</a><a href="#" onclick="showToast('FB Page Coming Soon');return false">📘 FB Page</a><a href="#" onclick="showToast('Helpline: 01837450067');return false">🎧 Helpline</a></div></div>
+<div class="newsBox"><b>📰 News & promotions</b><div class="newsItem"><span>🎁</span><div><b>Daily Giveaway Live!</b><br><small>Telegram e join korlei daily giveaway</small></div></div><div class="newsItem"><span>⚡</span><div><b>30 Sec Robot Delivery</b><br><small>AI Robot diye auto delivery</small></div></div><div class="newsItem"><span>👑</span><div><b>Reseller 10% OFF</b><br><small>10000 Tk kinlei Reseller Unlock</small></div></div></div>
+<div class="footer-info"><div class="flogo">🥷 <b>ninjatopup.com</b></div><p>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন। তাহলে দ্রুত সমাধান পেয়ে যাবেন।</p><p>নোটিশ:<br>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন। তাহলে দ্রুত সমাধান পেয়ে যাবেন।</p><div class="row2"><button onclick="window.open('https://youtube.com','_blank')">▶ YouTube</button><button onclick="window.open('https://t.me/+Q6GAbYR_AusxMjE1','_blank')">✈ Telegram</button></div><h2 style="margin-top:14px">Contact Us</h2><div style="background:#f5f5f5;border-radius:12px;padding:12px;margin-top:8px">✈️ <b>Telegram HelpLine ✅</b><br><small>সকাল ৮টা থেকে রাত ১২টা</small></div><p style="text-align:center;margin-top:14px">About Us &nbsp; Terms & Conditions &nbsp; Privacy Policy<br>Refund & Return Policy &nbsp; Delete Account Policy</p><p style="text-align:center">All Rights Reserved | Developed By <b>Team NINJA</b></p></div>
 </main>
 
-<!-- PRODUCT -->
-<main id="page-product" class="page">
-  <button onclick="go('home')" class="back">← Back</button>
-  <div class="prod-head"><div class="pimg" id="prodImg">💎</div><div><h2 id="productTitle">FF Like</h2><span class="ok">✓ 30 সেকেন্ডে ডেলিভারি - Robot</span></div></div>
-  <div class="card"><div class="step"><span>1</span><b>Select Recharge</b></div><div id="rechargeOptions" class="grid2"></div></div>
-  <div class="card"><div class="step"><span>2</span><b>Account Info</b></div><input id="detailUID" placeholder="এখানে গেমের আইডি কোড দিন"><button class="green-btn" onclick="checkUID()">🤖 Check UID - Robot</button><div id="uidResult" class="hide okbox">🤖 UID Found - <span id="showUID"></span></div></div>
-  <div class="card"><div class="step"><span>3</span><b>Select one option</b></div><div class="row2"><div class="pay sel" onclick="selectPay(this,'wallet')">🥷 NINJA<br>Wallet Pay</div><div class="pay" onclick="selectPay(this,'instant')">bKash / নগদ<br>Instant Pay - 01837450067</div></div><p>ⓘ ব্যালেন্স <b id="detailBalance">0</b>৳ &nbsp; ⓘ প্রয়োজন <b id="detailNeed">0</b>৳</p><button class="green-btn big" onclick="confirmOrder()">🤖 Buy Now - Robot Delivery</button></div>
-</main>
+<div class="modal" id="gameModal"><div class="modalBox"><div class="modalHead"><b id="gmTitle">Game</b><span onclick="closeModal('gameModal')" style="cursor:pointer">✕</span></div><div style="padding:14px"><div id="gmEmoji" style="font-size:60px;text-align:center"></div><p style="text-align:center;color:#00c853;font-weight:800">✓ 30 সেকেন্ডে ডেলিভারি - Robot</p><div id="gmTabs"></div><div id="gmPkgs"></div><label>Account Info</label><input id="gmPlayerId" placeholder="এখানে গেমের আইডি কোড দিন"><button class="btnGreen" onclick="checkUID()">🤖 Check UID - Robot</button><div id="uidResult" class="hidden" style="background:#eaffef;padding:10px;border-radius:10px;margin-top:8px;font-weight:800">🤖 UID Found - <span id="showUID"></span></div><div style="font-weight:900;margin-top:14px">Select one option</div><div class="payGrid" style="margin-top:8px"><div class="pay sel" id="payWalletBox" onclick="selectPayMode('wallet')">🥷 NINJA<br>Wallet Pay</div><div class="pay" id="payInstantBox" onclick="selectPayMode('instant')">bKash / নগদ<br>Instant Pay - 01837450067</div></div><p style="margin-top:10px">ⓘ ব্যালেন্স <b id="detailBalance">0</b>৳ &nbsp; ⓘ প্রয়োজন <b id="detailNeed">0</b>৳</p><div id="instantBox" class="hidden"><input id="instantTrx" placeholder="TrxID দিন - Ex: 9HX7K2L..."><p style="font-size:12px;color:#666">নাম্বার: <b>01837450067</b> <button onclick="navigator.clipboard.writeText('01837450067');showToast('✅ Number Copy Hoise!')">⎙ কপি</button></p></div><button class="btnGreen" onclick="confirmOrder()">🤖 Buy Now - Robot Delivery</button></div></div></div>
+<div class="modal" id="walletModal"><div class="modalBox"><div class="modalHead"><b>💳 Wallet - Add Money</b><span onclick="closeModal('walletModal')" style="cursor:pointer">✕</span></div><div style="padding:14px"><b id="walletName">Guest</b><br><small id="walletEmail"></small><h2 style="margin-top:10px">৳ <span id="bal2">0</span></h2><p>🪙 Coin: <span id="walletCoin">0</span> | 🛍️ Order: <span id="totalOrders">0</span></p><label>AMOUNT</label><input id="addAmt" type="number" placeholder="Enter amount - Minimum 10 Tk"><button class="btnMain" onclick="goAddMoneyPay()">🧾 Add Money Securely →</button><div id="addPayBox" class="hidden"><div class="payGrid" style="margin-top:12px"><div class="pay" onclick="setAddPay('bKash',this)">🩷 bKash<br><small>01837450067</small></div><div class="pay" onclick="setAddPay('Nagad',this)">🟠 নগদ<br><small>01636487523</small></div><div class="pay" onclick="setAddPay('Rocket',this)">🚀 রকেট<br><small>01837450067</small></div><div class="pay" onclick="setAddPay('Upay',this)">🟡 উপায়<br><small>01837450067</small></div></div><input id="addTrx" placeholder="TrxID দিন"><button class="btnGreen" onclick="addMoney()">পে করুন →</button><p style="font-size:12px;color:#e91e63;margin-top:6px">⚠️ ভুল TrxID দিলে টাকা Add হবে না। একই TrxID ২ বার চলবে না।</p></div></div></div></div>
+<div class="modal" id="accountModal"><div class="modalBox"><div class="modalHead"><b>👤 My Account - NINJA</b><span onclick="closeModal('accountModal')" style="cursor:pointer">✕</span></div><div style="padding:14px" id="accBox"></div></div></div>
+<div class="modal" id="ordersModal"><div class="modalBox"><div class="modalHead"><b>🧳 My Orders</b><span onclick="closeModal('ordersModal')" style="cursor:pointer">✕</span></div><div style="padding:14px" id="ordersBox"></div></div></div>
+<div class="modal" id="codesModal"><div class="modalBox"><div class="modalHead"><b>🧾 My Codes</b><span onclick="closeModal('codesModal')" style="cursor:pointer">✕</span></div><div style="padding:14px" id="codesBox"></div></div></div>
+<div class="modal" id="referModal"><div class="modalBox"><div class="modalHead"><b>🔗 Refer & Earn - 10%</b><span onclick="closeModal('referModal')" style="cursor:pointer">✕</span></div><div style="padding:14px"><p>তোমার Code</p><h1 id="myReferCode">-</h1><button class="btnGreen" onclick="copyRefer()">📋 Copy Code</button><input id="myReferLink" readonly><button class="btnBlack" onclick="copyLink()">Copy Link</button><p style="margin-top:10px">Refer: <b id="referCount">0</b> | Earn: <b id="referEarn">0 Tk</b></p><div id="referHistory"></div></div></div></div>
 
-<!-- ORDERS -->
-<main id="page-orders" class="page"><h2>My Orders</h2><div id="ordersList"></div><button class="black-btn" onclick="go('home')">ORDER NOW</button></main>
-
-<!-- ADD MONEY -->
-<main id="page-addmoney" class="page">
-  <div class="add-hero"><span class="pill2">⚡ INSTANT & SECURE</span><h1>Add Money to<br><span>ninjatopup</span></h1><p>Fast, protected wallet recharge for uninterrupted top-ups.</p><div class="taka">৳ <span>+</span></div></div>
-  <div class="card"><div class="step"><span>🧾</span><div><b>Enter Amount</b><br><small>Type the amount you want to add.</small></div></div><label>AMOUNT</label><div class="amt-input">৳ <input id="addAmt" type="number" placeholder="Enter amount"></div><p class="green">✓ Amount will be added to your ninjatopup wallet</p><button class="grey-btn" onclick="goToPay()">🧾 Add Money Securely →</button><div class="row3"><div>⚡<b>Instant</b><small>Quick balance update</small></div><div>🔒<b>Secure</b><small>Protected payment</small></div><div>🎧<b>Support</b><small>Help when needed</small></div></div><div class="safe">🛡 <div><b>100% Safe & Secure</b><br><small>Your payment is encrypted and handled through trusted payment partners.</small></div></div></div>
-  <div class="card"><div class="step"><span>▶</span><div><b>How to add money</b><br><small>Watch the short guide before completing your payment.</small></div></div><div class="video-box">Bangla QR এর মাধ্যমে কিভাবে<br>ninjatopup<br><span>এখানে দেখুন ▶ YouTube</span></div></div>
-  <div class="footer-info"><div class="flogo">🥷 <b>ninjatopup.com</b></div><p>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন।</p></div>
-</main>
-
-<!-- PAYMENT -->
-<main id="page-payment" class="page">
-  <div class="pay-head"><button onclick="go('addmoney')">🏠</button><button onclick="go('home')">✕</button></div>
-  <h2 class="center">Payment</h2>
-  <button class="blue-btn">মোবাইল ব্যাংকিং</button>
-  <div class="grid2 paygrid">
-    <div class="paycard" onclick="selectGateway('Rocket',this)">🚀 <b>রকেট</b><small>01837450067</small></div>
-    <div class="paycard" onclick="selectGateway('Upay',this)">🟡 <b>উপায়</b><small>01837450067</small></div>
-    <div class="paycard sel" onclick="selectGateway('bKash',this)">🩷 <b>bKash</b><small>01837450067</small></div>
-    <div class="paycard" onclick="selectGateway('Nagad',this)">🟠 <b>নগদ</b><small>01636487523</small></div>
-  </div>
-  <div class="card"><p><b>ট্রানজেকশন আইডি দিন</b></p><input id="trxId" placeholder="TrxID দিন - Ex: 9HX7K2L..."><p>নাম্বার: <b id="finalNumber">01837450067</b> <button onclick="copyNum()">⎙ কপি</button></p><p>পরিমাণ: <b id="finalAmt">0</b>৳</p><p class="red">⚠️ ভুল TrxID দিলে টাকা Add হবে না। একই TrxID ২ বার চলবে না।</p></div>
-  <button class="lightblue-btn" onclick="doVerify()">পে করুন <span id="payAmtText">0.00</span></button>
-</main>
-
-<!-- CODES -->
-<main id="page-codes" class="page"><h2>My Codes</h2><div class="card center"><p>No code data found !</p><input id="redeemInput" placeholder="Redeem Code - NINJA10"><button class="green-btn" onclick="redeem()">Redeem Code</button><p id="redeemMsg"></p></div></main>
-
-<!-- ACCOUNT -->
-<main id="page-account" class="page">
-  <h3 class="small-title">ACCOUNT</h3><h2>User Information</h2>
-  <div class="card info">
-    <div class="info-row">👤 <div><small>NAME</small><b id="accName">-</b></div></div>
-    <div class="info-row">📞 <div><small>PHONE</small><b id="accPhone">-</b></div></div>
-    <div class="info-row">✉️ <div><small>EMAIL</small><b id="accEmail">-</b></div></div>
-    <div class="info-row">🪪 <div><small>USER ID</small><b id="accId">-</b></div></div>
-  </div>
-  <div class="card"><p>Wallet Balance</p><h1>Tk <span id="wallet">0</span></h1><p>Rank: <b id="rankName">Bronze</b> | Orders: <b id="statOrders">0</b> | Total Spend: <b id="statTotal">0 Tk</b></p><button class="black-btn" onclick="logout()">Logout</button></div>
-  <div class="footer-info"><div class="flogo">🥷 <b>ninjatopup.com</b></div><p>কোন সমস্যায় পড়লে টেলিগ্রাম এ যোগাযোগ করবেন।</p></div>
-</main>
-
-<!-- REFER -->
-<main id="page-refer" class="page"><h2>🔗 Refer & Earn - 10%</h2><div class="card"><p>তোমার Code</p><h1 id="myReferCode">-</h1><button class="green-btn" onclick="copyRefer()">📋 Copy Code</button><input id="myReferLink" readonly><button class="black-btn" onclick="copyLink()">Copy Link</button></div><div class="card">Refer: <b id="referCount">0</b> | Earn: <b id="referEarn">0 Tk</b><div id="referHistory"></div></div></main>
-
+<div class="toast" id="toast"></div>
 <a class="float" href="https://wa.me/8801636487523" target="_blank">🎧</a>
+<div style="position:fixed;right:14px;bottom:165px;z-index:80;background:#fff;border-radius:14px;padding:8px 12px;box-shadow:0 4px 16px rgba(0,0,0,.2);font-size:12px;font-weight:800">🤖 Happy to help!</div>
+<nav class="bottom"><button onclick="goHome()">🏠<br>Home</button><button onclick="openMyOrders()">🧳<br>My Orders</button><button class="center" onclick="goAddMoney()">+</button><button onclick="openMyCodes()">🧾<br>My Codes</button><button onclick="openAccount()">👤<br>My Account</button></nav>
 
-<nav class="bottom">
-  <button onclick="go('home')" data-p="home">🏠<br>Home</button>
-  <button onclick="go('orders')" data-p="orders">🧳<br>My Orders</button>
-  <button onclick="go('addmoney')" data-p="addmoney" class="center-btn">+</button>
-  <button onclick="go('codes')" data-p="codes">🧾<br>My Codes</button>
-  <button onclick="go('account')" data-p="account">👤<br>My Account</button>
-</nav>
-
-<script src="games.js"></script>
-<script src="app.js"></script>
-</body></html>
+<script>
+// ZOOM OFF
+document.addEventListener('gesturestart',e=>e.preventDefault());document.addEventListener('touchmove',e=>{if(e.touches&&e.touches.length>1)e.preventDefault()},{passive:false});let _lt=0;document.addEventListener('touchend',e=>{let n=Date.now();if(n-_lt<300)e.preventDefault();_lt=n},{passive:false});document.addEventListener('dblclick',e=>e.preventDefault());document.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&(e.key==='+'||e.key==='-'||e.key==='0'))e.preventDefault()});
+let curGame=null,curPkg=null,curPkgGroup="Diamond",curPayMode="wallet",curAddPay="bKash",curAddAmt=0;
+const WA="01837450067";
+function getUser(){try{return JSON.parse(localStorage.getItem("ninja_user")||"null")}catch(e){return null}}
+function getBal(){let u=getUser();if(!u)return 0;try{return parseInt(JSON.parse(localStorage.getItem("ninja_bal")||"{}")[u.phone]||0)}catch(e){return 0}}
+function setBal(v){let u=getUser();if(u){let m={};try{m=JSON.parse(localStorage.getItem("ninja_bal")||"{}")}catch(e){}m[u.phone]=v;localStorage.setItem("ninja_bal",JSON.stringify(m))}let a=document.getElementById('walletTop');if(a)a.innerText=v;let b=document.getElementById('bal2');if(b)b.innerText=v;let c=document.getElementById('detailBalance');if(c)c.innerText=v;}
+function getSpent(){let u=getUser();if(!u)return 0;return JSON.parse(localStorage.getItem("ninja_orders")||"[]").filter(x=>x.phone===u.phone).reduce((s,x)=>s+(x.price||0),0)}
+function getRank(s){if(s>=10000)return"Reseller 👑";if(s>=5000)return"Gold 🥇";if(s>=1000)return"Silver 🥈";return"Bronze 🛡️"}
+function showToast(m){let t=document.getElementById('toast');t.innerText=m;t.style.display='block';setTimeout(()=>t.style.display='none',2500)}
+function closeModal(id){document.getElementById(id).classList.remove('open')}
+function showLogin(){document.getElementById('loginPage').classList.add('show')}function hideLogin(){document.getElementById('loginPage').classList.remove('show')}
+function showForgot(){document.getElementById('forgotBox').classList.add('open')}function hideForgot(){document.getElementById('forgotBox').classList.remove('open')}
+function doForgot(){let e=document.getElementById('forgotEmail').value.trim(),n=document.getElementById('forgotNewPass').value,c=document.getElementById('forgotConfirmPass').value;if(!e||n.length<6||n!==c){showToast("❌ Gmail + 6 digit + Confirm মিলাও");return}let users=JSON.parse(localStorage.getItem("ninja_users")||"{}");if(!users[e]){showToast("❌ এই Gmail এ Account নাই");return}users[e].pass=n;localStorage.setItem("ninja_users",JSON.stringify(users));hideForgot();showToast("✅ Password Change Hoise!");}
+function doLogin(mode){let email=document.getElementById('loginEmail').value.trim(),name=document.getElementById('loginName').value.trim(),pass=document.getElementById('loginPass').value,ref=document.getElementById('referInput').value.trim().toUpperCase();if(!email||!pass||pass.length<6){showToast("Gmail + 6 digit Password dao!");return}let users=JSON.parse(localStorage.getItem("ninja_users")||"{}");if(mode==='signup'){if(users[email]){showToast("এই Gmail এ Account আছে - Login করো");return}users[email]={name:name||email.split('@')[0],pass:pass};localStorage.setItem("ninja_users",JSON.stringify(users));}if(mode==='login'){if(!users[email]||users[email].pass!==pass){showToast("❌ Password vul!");return}}if(mode==='auto'){if(!users[email]){users[email]={name:name||email.split('@')[0],pass:pass};localStorage.setItem("ninja_users",JSON.stringify(users));}else if(users[email].pass!==pass){showToast("❌ Password vul!");return}}let u={name:users[email].name||name||email.split('@')[0],phone:email,email:email};localStorage.setItem("ninja_user",JSON.stringify(u));if(ref&&ref.startsWith("NINJA-")){let coins=JSON.parse(localStorage.getItem("ninja_coins")||"{}");let all=JSON.parse(localStorage.getItem("ninja_users")||"{}");coins[email]=parseInt(coins[email]||0)+1;localStorage.setItem("ninja_coins",JSON.stringify(coins));}hideLogin();setBal(getBal());updateUI();showToast("✅ Login Hoise - Welcome "+u.name);}
+function logout(){localStorage.removeItem("ninja_user");location.reload();}
+function goHome(){document.getElementById('loginPage').classList.remove('show');window.scrollTo({top:0,behavior:'smooth'});if(getUser())hideLogin();}
+function goAddMoney(){let u=getUser();if(!u){showLogin();return}document.getElementById('walletName').innerText=u.name||"Guest";document.getElementById('walletEmail').innerText=u.email||"";document.getElementById('bal2').innerText=getBal();document.getElementById('walletModal').classList.add('open')}
+function goToPay(){}
+function updateUI(){let u=getUser();let lt=document.getElementById('loginTopBtn');if(lt)lt.innerText=u?"Logout":"Sign in";if(u&&lt)lt.onclick=function(){logout()};let hp=document.getElementById('headerPhoto');if(hp&&u)hp.src="https://i.pravatar.cc/100?u="+u.email;setBal(getBal());renderRecent();renderTop();}
+function renderGames(){if(typeof GAMES==='undefined')return;let html=GAMES.map(g=>{let cls=g.badge==="HOT"?"":" green";if(g.badge==="NEW")cls=" blue";return `<div class="card" onclick="openGame(${g.id})"><span class="badge${cls}">${g.badge}</span><span class="tag">${g.tag}</span><div class="img">${g.img?`<img src="${g.img}" onerror="this.style.display='none'">`:""}<span>${g.emoji}</span></div><div class="name">${g.name}</div></div>`}).join('');document.getElementById('gameGrid').innerHTML=html;document.getElementById('allGrid').innerHTML=html;}
+function renderFFPkgs(){let list=FF_GROUPS[curPkgGroup]||[];document.getElementById('gmPkgs').innerHTML='<div style="font-weight:900;margin:10px 0 6px">1. Select Recharge - '+curPkgGroup+'</div><div class="pkgGrid">'+list.map((p,i)=>`<div class="pkg ${curPkg&&curPkg[0]===p[0]?'sel':''}" onclick="selectFFPkg('${curPkgGroup}',${i})"><b>${p[0]}</b><span>Tk ${p[1]}</span></div>`).join('')+'</div>';}
+function selectFFPkg(g,i){curPkgGroup=g;curPkg=FF_GROUPS[g][i];document.querySelectorAll('#gmPkgs .pkg').forEach(x=>x.classList.remove('sel'));let a=document.querySelectorAll('#gmPkgs .pkg');if(a[i])a[i].classList.add('sel');document.getElementById('detailNeed').innerText=curPkg[1];showToast("✅ "+curPkg[0]+" Select Hoise");}
+function selectPkg(i,el){curPkg=curGame.pkgs[i];document.querySelectorAll('#gmPkgs .pkg').forEach(x=>x.classList.remove('sel'));el.classList.add('sel');document.getElementById('detailNeed').innerText=curPkg[1];showToast("✅ "+curPkg[0]+" Select Hoise");}
+function openGame(id){curGame=GAMES.find(g=>g.id===id);curPkg=null;document.getElementById('gmTitle').innerText=curGame.name;document.getElementById('gmEmoji').innerText=curGame.emoji;document.getElementById('gmPlayerId').placeholder=curGame.label;document.getElementById('gmPlayerId').value="";document.getElementById('uidResult').classList.add('hidden');document.getElementById('detailBalance').innerText=getBal();document.getElementById('detailNeed').innerText="0";let tabs=document.getElementById('gmTabs');if(curGame.name.includes("Free Fire")&&curGame.id===1){curPkgGroup="Diamond";tabs.innerHTML='<div class="pkgTabs">'+Object.keys(FF_GROUPS).map((k,i)=>`<button class="${i===0?'on':''}" onclick="curPkgGroup='${k}';curPkg=null;document.querySelectorAll('#gmTabs button').forEach(b=>b.classList.remove('on'));this.classList.add('on');renderFFPkgs()">${k}</button>`).join('')+'</div>';renderFFPkgs();}else{tabs.innerHTML='';document.getElementById('gmPkgs').innerHTML='<div style="font-weight:900;margin:10px 0 6px">1. Select Recharge</div><div class="pkgGrid">'+curGame.pkgs.map((p,i)=>`<div class="pkg" onclick="selectPkg(${i},this)"><b>${p[0]}</b><span>Tk ${p[1]}</span></div>`).join('')+'</div>';}document.getElementById('gameModal').classList.add('open');}
+function checkUID(){let uid=document.getElementById('gmPlayerId').value.trim();if(!uid){alert("UID dao!");return}document.getElementById('showUID').innerText=uid;document.getElementById('uidResult').classList.remove('hidden');showToast("🤖 UID Found!");}
+function selectPayMode(m){curPayMode=m;document.getElementById('payWalletBox').className="pay"+(m==="wallet"?" sel":"");document.getElementById('payInstantBox').className="pay"+(m==="instant"?" sel":"");document.getElementById('instantBox').classList.toggle('hidden',m!=="instant");}
+function confirmOrder(){if(!curPkg){alert("Package select koro!");return}let pid=document.getElementById('gmPlayerId').value.trim();if(!pid){alert(curGame.label);return}let u=getUser();if(!u){showLogin();return}let price=curPkg[1];if(curPayMode==="wallet"){if(getBal()<price){alert("Wallet e taka nai! Instant Pay use koro.");selectPayMode('instant');return}setBal(getBal()-price);}else{let trx=document.getElementById('instantTrx').value.trim().toUpperCase();if(!/^[A-Z0-9]{8,12}$/.test(trx)){alert("❌ Vul TrxID!");return}let used=JSON.parse(localStorage.getItem("ninja_used_trx")||"[]");if(used.includes(trx)){alert("❌ Ei TrxID agei bebohar hoise!");return}used.push(trx);localStorage.setItem("ninja_used_trx",JSON.stringify(used));}let o=JSON.parse(localStorage.getItem("ninja_orders")||"[]");o.unshift({game:curGame.name,pkg:curPkg[0],price:price,pid:pid,phone:u.phone,name:u.name,status:"Pending",payMode:curPayMode,time:new Date().toLocaleString('en-GB')});localStorage.setItem("ninja_orders",JSON.stringify(o));closeModal('gameModal');alert("⏳ Order Pending! Robot Delivery dibe.");renderRecent();renderTop();openMyOrders();}
+function renderRecent(){let o=JSON.parse(localStorage.getItem("ninja_orders")||"[]");let el=document.getElementById('recentList');if(!el)return;if(!o.length){el.innerHTML='<p style="color:#666;font-size:13px;padding:10px 0">Ekhono kono order nai</p>';return}el.innerHTML=o.slice(0,5).map(x=>`<div style="display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee"><div style="width:42px;height:42px;border-radius:50%;background:#fff0f5;display:flex;align-items:center;justify-content:center;font-weight:900">${(x.name||"U").charAt(0).toUpperCase()}</div><div style="flex:1"><b>${x.name}</b><br><small>${x.pkg} - ৳${x.price}</small></div><span style="background:#eaffef;color:#00a651;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:900">⏳ ${x.status}</span></div>`).join('');}
+function renderTop(){}
+function goAddMoneyPay(){let amt=parseInt(document.getElementById('addAmt').value||0);if(!amt||amt<10){alert("Minimum 10 Tk!");return}curAddAmt=amt;document.getElementById('addPayBox').classList.remove('hidden');showToast("Amount: Tk "+amt+" - Method select koro");}
+function setAddPay(m,el){curAddPay=m;document.querySelectorAll('#addPayBox .pay').forEach(x=>x.classList.remove('sel'));if(el)el.classList.add('sel');showToast(m+" Select Hoise");}
+function addMoney(){let trx=document.getElementById('addTrx').value.trim().toUpperCase();if(!/^[A-Z0-9]{8,12}$/.test(trx)){alert("❌ Vul TrxID!");return}let used=JSON.parse(localStorage.getItem("ninja_used_trx")||"[]");if(used.includes(trx)){alert("❌ Ei TrxID agei bebohar hoise!");return}used.push(trx);localStorage.setItem("ninja_used_trx",JSON.stringify(used));let u=getUser();let pend=JSON.parse(localStorage.getItem("ninja_add_pending")||"[]");pend.unshift({phone:u?u.phone:'Guest',amount:curAddAmt,trx:trx,method:curAddPay,time:new Date().toLocaleString('en-GB')});localStorage.setItem("ninja_add_pending",JSON.stringify(pend));closeModal('walletModal');document.getElementById('addTrx').value="";alert("⏳ Add Money Pending! Admin check kore Wallet e dibe.");}
+function openAccount(){let u=getUser();if(!u){showLogin();return}let spent=getSpent();let orders=JSON.parse(localStorage.getItem("ninja_orders")||"[]").filter(x=>x.phone===u.phone);let coins=JSON.parse(localStorage.getItem("ninja_coins")||"{}");let coin=parseInt(coins[u.phone]||0);document.getElementById('accBox').innerHTML=`<h3>ACCOUNT</h3><h2>User Information</h2><div style="background:#f8f8f8;border-radius:14px;padding:14px;margin-top:10px"><p>👤 NAME<br><b>${u.name}</b></p><p style="margin-top:8px">📞 PHONE<br><b>${u.phone}</b></p><p style="margin-top:8px">✉️ EMAIL<br><b>${u.email}</b></p><p style="margin-top:8px">🪪 USER ID<br><b>NINJA-${String(u.email).replace(/[^0-9]/g,"").slice(-5)}</b></p></div><div style="background:#fff;border:1px solid #eee;border-radius:14px;padding:14px;margin-top:12px"><p>Wallet Balance</p><h1>Tk ${getBal()}</h1><p>Rank: <b>${getRank(spent)}</b> | Orders: <b>${orders.length}</b> | Total Spend: <b>${spent} Tk</b> | Coin: <b>${coin}</b></p><button class="btnMain" onclick="closeModal('accountModal');goAddMoney()">Add Money</button><button class="btnGreen" onclick="closeModal('accountModal');document.getElementById('referModal').classList.add('open');loadRefer()">🔗 Refer & Earn</button><button class="btnBlack" onclick="logout()">Logout</button></div>`;document.getElementById('accountModal').classList.add('open');}
+function openMyOrders(){let u=getUser();let o=JSON.parse(localStorage.getItem("ninja_orders")||"[]");let mine=u?o.filter(x=>x.phone===u.phone):o;document.getElementById('ordersBox').innerHTML=mine.length?mine.map(x=>`<div style="padding:10px;border-bottom:1px solid #eee"><b>${x.game} - ${x.pkg}</b><br><small>ID: ${x.pid} | ৳${x.price} | ${x.status} | ${x.time}</small></div>`).join(''):'<p>Ekhono kono order nai</p><button class="btnBlack" onclick="closeModal(\'ordersModal\');goHome()">ORDER NOW</button>';document.getElementById('ordersModal').classList.add('open');}
+function openMyCodes(){let u=getUser();let o=JSON.parse(localStorage.getItem("ninja_orders")||"[]");let mine=u?o.filter(x=>x.phone===u.phone):[];document.getElementById('codesBox').innerHTML=mine.length?mine.map(x=>`<div style="padding:12px;border:1px dashed #e91e63;border-radius:12px;margin-bottom:10px"><b>${x.game} - ${x.pkg}</b><br><small>Code: <b>NINJA-${x.pid}</b> | ${x.status}</small></div>`).join(''):'<p style="text-align:center">No code data found !</p><input id="redeemInput" placeholder="Redeem Code - NINJA10"><button class="btnGreen" onclick="redeem()">Redeem Code</button><p id="redeemMsg"></p>';document.getElementById('codesModal').classList.add('open');}
+function redeem(){let c=document.getElementById('redeemInput').value.trim().toUpperCase();if(c==="NINJA10"){let u=getUser();if(!u){showLogin();return}setBal(getBal()+10);showToast("✅ 10 Tk Redeem Hoise!");}else{showToast("❌ Vul Code!");}}
+function loadRefer(){let u=getUser();if(!u)return;let code="NINJA-"+String(u.email).replace(/[^0-9]/g,"").slice(-5);document.getElementById('myReferCode').innerText=code;document.getElementById('myReferLink').value=location.origin+location.pathname+"?ref="+code;let coins=JSON.parse(localStorage.getItem("ninja_coins")||"{}");document.getElementById('referCount').innerText=coins[u.phone]||0;document.getElementById('referEarn').innerText=(coins[u.phone]||0)*10+" Tk";}
+function copyRefer(){let u=getUser();if(!u){showLogin();return}let code="NINJA-"+String(u.email).replace(/[^0-9]/g,"").slice(-5);navigator.clipboard.writeText(code).then(()=>showToast("✅ Code Copy Hoise!"));}
+function copyLink(){let u=getUser();if(!u)return;let code="NINJA-"+String(u.email).replace(/[^0-9]/g,"").slice(-5);navigator.clipboard.writeText(location.origin+location.pathname+"?ref="+code).then(()=>showToast("✅ Link Copy Hoise!"));}
+function playWin(g){let u=getUser();if(!u){showLogin();return}let win=Math.floor(Math.random()*20);showToast("🎲 "+g+" - Tumi "+win+" Coin Paiso! (Demo)");}
+renderGames();updateUI();if(getUser())hideLogin();
+</script></body></html>
