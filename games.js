@@ -1,20 +1,10 @@
-// NINJA TOPUP - সব গেম + দাম এখান থেকে আসবো। দাম বদলাইতে চাইলে শুধু এই ফাইল বদলাও
-const GAMES = [
-  {id:'25diamond', icon:'💎', tag:'', title:'25 Diamond', sub:'25 DIAMOND GIVEAWAY', packs:[{name:'25 Diamond',price:25}]},
-  {id:'ffuid', icon:'🔥', tag:'Ai ডেলিভারি', title:'FF UID', sub:'FF TopUp (BD)', packs:[{name:'25 Diamond',price:25},{name:'50 Diamond',price:45},{name:'100 Diamond',price:85},{name:'210 Diamond',price:170},{name:'310 Diamond',price:250},{name:'520 Diamond',price:410},{name:'1060 Diamond',price:820}]},
-  {id:'weeklylite', icon:'W💎', tag:'Ai ডেলিভারি', title:'উইকলি লাইট', sub:'Weekly Lite (BD Server)', packs:[{name:'Weekly Lite',price:45}]},
-  {id:'weekly', icon:'W💎', tag:'Ai ডেলিভারি', title:'উইকলি', sub:'Weekly', packs:[{name:'Weekly',price:149}]},
-  {id:'monthly', icon:'M💎', tag:'Ai ডেলিভারি', title:'মান্থলি', sub:'Monthly', packs:[{name:'Monthly',price:749}]},
-  {id:'membership', icon:'W M', tag:'Ai ডেলিভারি', title:'MEMBERSHIP', sub:'Weekly/Monthly Offer', packs:[{name:'Weekly + Monthly',price:890}]},
-  {id:'levelup', icon:'🎖️', tag:'Ai ডেলিভারি', title:'লেভেল আপ পাস', sub:'New Level Up Pass BD', packs:[{name:'Level Up Pass',price:109}]},
-  {id:'indo', icon:'🇮🇩', tag:'Ai ডেলিভারি', title:'ইন্দোনেশিয়া সার্ভার', sub:'Indonesia Server (UID)', packs:[{name:'70 Diamond Indo',price:85},{name:'140 Diamond Indo',price:165}]},
-  {id:'like', icon:'👍', tag:'Ai ডেলিভারি', title:'FREE FIRE লাইক', sub:'FF Like', packs:[{name:'100 Like',price:29},{name:'500 Like',price:125}]},
-  {id:'unipin', icon:'🎟️', tag:'Ai ডেলিভারি', title:'UniPin ভাউচার', sub:'Unipin Voucher (BD)', packs:[{name:'UniPin 100 TK',price:109},{name:'UniPin 1000 TK',price:1099}]},
-  {id:'shell', icon:'🐚', tag:'Ai ডেলিভারি', title:'GARENA MALAYSIAN SHELL', sub:'MY SHELL', packs:[{name:'Shell 100',price:110}]},
-  {id:'spin', icon:'🎡', tag:'Ai ডেলিভারি', title:'FREE SPIN', sub:'FREE SPIN', packs:[{name:'Free Spin',price:25}]},
-];
-const SOCIAL = [
-  {icon:'📘', title:'Facebook', sub:'Facebook Subscription'},
-  {icon:'📸', title:'Instagram', sub:'Instagram Followers'},
-  {icon:'▶️', title:'YouTube', sub:'YouTube Subscriber'},
+// games.js - SOB GAME + PACKAGE EKHAN THEKE ASBE
+var FF_GROUPS={"Diamond":[["25 Diamond",29],["50 Diamond",47],["115 Diamond",95],["240 Diamond",185],["355 Diamond",274],["505 Diamond",388],["610 Diamond",465],["850 Diamond",647],["1090 Diamond",825],["1240 Diamond",950],["1720 Diamond",1310],["2090 Diamond",1590],["2530 Diamond",1850],["5060 Diamond",3710],["10120 Diamond",7420]],"Weekly / Monthly":[["Weekly",185],["2X Weekly",362],["3X Weekly",540],["5X Weekly",905],["Monthly",905],["2X Monthly",1800]],"Weekly Lite":[["Weekly Lite",54],["2x Weekly Lite",102],["3x Weekly Lite",150],["4x Weekly Lite",199],["5x Weekly Lite",248]],"Level Up Pass":[["Level Up - Level 6",52],["Level Up - Level 10",92],["Level Up - Level 15",92],["Level Up - Level 20",92],["Level Up - Level 25",92],["Level Up - Level 30",126]]};
+var GAMES=[
+{id:1,name:"Free Fire Topup",cat:"Games",emoji:"🔥",badge:"BEST RATE",tag:"DIAMONDS",label:"Enter Free Fire UID",img:"https://i.ibb.co/DDmdVS2L/IMG-20261123-WA0003.jpg",pkgs:[]},
+{id:2,name:"PUBG Mobile",cat:"Games",emoji:"🎯",badge:"HOT",tag:"USERNAME",label:"Enter PUBG UID",img:"",pkgs:[["60 UC",132],["120 UC",265],["180 UC",397],["240 UC",530],["325 UC",668],["660 UC",1325],["985 UC",1955]]},
+{id:3,name:"Mobile Legends Topup",cat:"Games",emoji:"⚔️",badge:"NEW",tag:"DIAMONDS",label:"Enter MLBB ID + Server",img:"",pkgs:[["86 Diamonds",96],["172 Diamonds",191],["257 Diamonds",286],["515 Diamonds",572],["1049 Diamonds",1150]]},
+{id:4,name:"TikTok Coins",cat:"Social",emoji:"🎵",badge:"HOT",tag:"USERNAME",label:"Enter TikTok Username - @username",img:"",pkgs:[["70 Coins",128],["350 Coins",605],["700 Coins",1160],["1400 Coins",2300],["3500 Coins",5700]]},
+{id:5,name:"Roblox Robux",cat:"Games",emoji:"🧱",badge:"BEST RATE",tag:"USERNAME",label:"Enter Roblox Username",img:"",pkgs:[["80 Robux",99],["400 Robux",479],["800 Robux",957],["1700 Robux",1900]]},
+{id:6,name:"eFootball Coin",cat:"Games",emoji:"⚽",badge:"NEW",tag:"USERNAME",label:"Enter eFootball UID",img:"",pkgs:[["100 Coins",110],["550 Coins",550],["1050 Coins",1050],["2150 Coins",2100]]}
 ];
